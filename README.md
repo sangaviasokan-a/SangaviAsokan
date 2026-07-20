@@ -148,24 +148,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sangaviasokan-a&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=sangaviasokan-a&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sangaviasokan-a&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <p align="left">
